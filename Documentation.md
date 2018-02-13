@@ -1,5 +1,9 @@
 ## Installing the Extension
-The easiest way to install the extension is via the Chrome Web Store.
+To install from here download the folder and create a zip archive. Then open
+
+`chrome:://extensions`
+
+in your Chrome browser and drag'n'drop the zip archive there. Make sure to enable developer extensions.
 
 ## Setting up a Board for Squadification
 All boards containing a list named _Squadification Constraints_ will be recognized as a squadify board by the extension.
