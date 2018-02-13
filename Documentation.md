@@ -1,4 +1,6 @@
 ## Installing the Extension
+The easiest way to install the extension is via the Chrome web store.
+
 To install from here download the folder and create a zip archive. Then open
 
 `chrome:://extensions`
