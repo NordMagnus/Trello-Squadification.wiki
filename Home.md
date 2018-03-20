@@ -2,7 +2,7 @@
 
 This is a Chrome Extension to enable squadification in distributed teams. For more information on the squadification concept please have a look at the book _Creating Great Teams_:
 
-<img src="img/Book-Cover.jpg" alt="Drawing" style="margin: 30px; display: block; margin-left: auto; margin-right: auto; width: 50%;width: 200px;"/>
+<img src="img/Book-Cover.jpg" alt="Drawing" style="margin: 30px; display: block; margin-left: auto; margin-right: auto; width: 50%;width: 100px;"/>
 
 The extension works by specifying team constraints in one list named _Squadification Constraints_ (see image below).
 
