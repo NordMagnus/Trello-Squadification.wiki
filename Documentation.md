@@ -1,3 +1,13 @@
+## Getting Started
+Here are the steps to get started. The functionality is detailed in the sections below.
+
+1. Install the plugin from Chrome Web Store
+2. Create a Trello board with a list named _Squadification Constraints_
+3. Add cards to the list describing the minimum team setup
+4. Add additional lists to represent the teams
+5. Optional: Add custom fields for things like experience, location, etc.
+6. Optional: Let people vote on confidence
+
 ## Installation
 The easiest way to install the extension is via the Chrome web store.
 
